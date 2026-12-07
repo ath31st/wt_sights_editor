@@ -1008,6 +1008,26 @@
       }
     },
     {
+      "id": "cn_t_34_85_tpo_50",
+      "country": "cn",
+      "nameEn": "T-34-85 (TPO-50)",
+      "nameRu": "T-34-85 (TPO-50)",
+      "zoomMin": 3.8,
+      "zoomMax": 4,
+      "sights": [
+        "AP",
+        "AP_Fast",
+        "HEAT",
+        "HE"
+      ],
+      "ammoSpeeds": {
+        "AP": 792,
+        "AP_Fast": 1020,
+        "HEAT": 842,
+        "HE": 785
+      }
+    },
+    {
       "id": "cn_t_34_85_zis_53_no215",
       "country": "cn",
       "nameEn": "T-34-85 No.215",
@@ -1325,6 +1345,24 @@
       "ammoSpeeds": {
         "AP_Fast": 808,
         "HE": 822
+      }
+    },
+    {
+      "id": "cn_vn_20",
+      "country": "cn",
+      "nameEn": "VN20",
+      "nameRu": "VN20",
+      "zoomMin": 6,
+      "zoomMax": 11,
+      "sights": [
+        "AP_Fast",
+        "APDS",
+        "HE"
+      ],
+      "ammoSpeeds": {
+        "AP_Fast": 970,
+        "APDS": 1180,
+        "HE": 250
       }
     },
     {
@@ -3393,6 +3431,22 @@
       }
     },
     {
+      "id": "fr_vbci_philoctetes",
+      "country": "fr",
+      "nameEn": "VBCI/T40",
+      "nameRu": "VBCI/T40",
+      "zoomMin": 2,
+      "zoomMax": 8,
+      "sights": [
+        "APDS",
+        "HE"
+      ],
+      "ammoSpeeds": {
+        "APDS": 1510,
+        "HE": 1000
+      }
+    },
+    {
       "id": "fr_vbci2_mct30",
       "country": "fr",
       "nameEn": "VBCI-2 (MCT30)",
@@ -3894,7 +3948,7 @@
         "HE"
       ],
       "ammoSpeeds": {
-        "HE": 381
+        "HE": 275
       }
     },
     {
@@ -3908,7 +3962,7 @@
         "HE"
       ],
       "ammoSpeeds": {
-        "HE": 381
+        "HE": 275
       }
     },
     {
@@ -4173,6 +4227,24 @@
       "sights": [
         "AP"
       ]
+    },
+    {
+      "id": "germ_leopard_1a3",
+      "country": "germ",
+      "nameEn": "Leopard A3A1",
+      "nameRu": "Leopard A3A1",
+      "zoomMin": 8,
+      "zoomMax": 15.9,
+      "sights": [
+        "HEAT",
+        "APDS",
+        "HE"
+      ],
+      "ammoSpeeds": {
+        "HEAT": 1174,
+        "APDS": 1455,
+        "HE": 732
+      }
     },
     {
       "id": "germ_leopard_1a5",
@@ -5983,6 +6055,83 @@
         "APDS": 1455,
         "HE": 732
       }
+    },
+    {
+      "id": "germ_railway_european_passenger_a_cab",
+      "country": "germ",
+      "nameEn": "germ_railway_european_passenger_a_cab",
+      "nameRu": "germ_railway_european_passenger_a_cab",
+      "zoomMin": 2.1,
+      "zoomMax": 3.7,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
+      "id": "germ_railway_european_passenger_a_trailer",
+      "country": "germ",
+      "nameEn": "germ_railway_european_passenger_a_trailer",
+      "nameRu": "germ_railway_european_passenger_a_trailer",
+      "zoomMin": 2.1,
+      "zoomMax": 3.7,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
+      "id": "germ_railway_modern_tram_flex_a",
+      "country": "germ",
+      "nameEn": "germ_railway_modern_tram_flex_a",
+      "nameRu": "germ_railway_modern_tram_flex_a",
+      "zoomMin": 2.1,
+      "zoomMax": 3.7,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
+      "id": "germ_railway_modern_tram_flex_b",
+      "country": "germ",
+      "nameEn": "germ_railway_modern_tram_flex_b",
+      "nameRu": "germ_railway_modern_tram_flex_b",
+      "zoomMin": 2.1,
+      "zoomMax": 3.7,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
+      "id": "germ_railway_modern_tram_flex_c",
+      "country": "germ",
+      "nameEn": "germ_railway_modern_tram_flex_c",
+      "nameRu": "germ_railway_modern_tram_flex_c",
+      "zoomMin": 2.1,
+      "zoomMax": 3.7,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
+      "id": "germ_railway_modern_tram_flex_d",
+      "country": "germ",
+      "nameEn": "germ_railway_modern_tram_flex_d",
+      "nameRu": "germ_railway_modern_tram_flex_d",
+      "zoomMin": 2.1,
+      "zoomMax": 3.7,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
+      "id": "germ_railway_modern_tram_flex_e",
+      "country": "germ",
+      "nameEn": "germ_railway_modern_tram_flex_e",
+      "nameRu": "germ_railway_modern_tram_flex_e",
+      "zoomMin": 2.1,
+      "zoomMax": 3.7,
+      "sights": [
+        "AP"
+      ]
     },
     {
       "id": "germ_railway_tram_a",
@@ -7995,6 +8144,24 @@
       }
     },
     {
+      "id": "it_c1_ariete_hitfact_mk2",
+      "country": "it",
+      "nameEn": "C1 Hitfact Mk.2",
+      "nameRu": "C1 Hitfact Mk.2",
+      "zoomMin": 8,
+      "zoomMax": 12,
+      "sights": [
+        "HEAT",
+        "APDS",
+        "HE"
+      ],
+      "ammoSpeeds": {
+        "HEAT": 1140,
+        "APDS": 1670,
+        "HE": 900
+      }
+    },
+    {
       "id": "it_c1_ariete_preserie",
       "country": "it",
       "nameEn": "Ariete (P)",
@@ -9725,6 +9892,17 @@
       }
     },
     {
+      "id": "jp_mmpm",
+      "country": "jp",
+      "nameEn": "jp_mmpm",
+      "nameRu": "jp_mmpm",
+      "zoomMin": 1.8,
+      "zoomMax": 3.5,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
       "id": "jp_navy_120mm_spg",
       "country": "jp",
       "nameEn": "Chi-Ha LG",
@@ -10890,6 +11068,17 @@
         "APDS": 1036,
         "HE": 495
       }
+    },
+    {
+      "id": "sw_aero_mr_vp",
+      "country": "sw",
+      "nameEn": "MR-VP",
+      "nameRu": "MR-VP",
+      "zoomMin": 1.8,
+      "zoomMax": 3.5,
+      "sights": [
+        "AP"
+      ]
     },
     {
       "id": "sw_asrad_r",
@@ -13987,7 +14176,7 @@
         "HE"
       ],
       "ammoSpeeds": {
-        "HE": 381
+        "HE": 275
       }
     },
     {
@@ -14917,6 +15106,17 @@
       ]
     },
     {
+      "id": "us_ai_coastal_asm_hcds_harpoon",
+      "country": "us",
+      "nameEn": "us_ai_coastal_asm_hcds_harpoon",
+      "nameRu": "us_ai_coastal_asm_hcds_harpoon",
+      "zoomMin": 1.8,
+      "zoomMax": 3.5,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
       "id": "us_ai_mlrs_atacms_m270",
       "country": "us",
       "nameEn": "us_ai_mlrs_atacms_m270",
@@ -15240,6 +15440,20 @@
       }
     },
     {
+      "id": "us_himag",
+      "country": "us",
+      "nameEn": "HIMAG",
+      "nameRu": "HIMAG",
+      "zoomMin": 2.6,
+      "zoomMax": 8,
+      "sights": [
+        "APDS"
+      ],
+      "ammoSpeeds": {
+        "APDS": 1463
+      }
+    },
+    {
       "id": "us_hstv_l",
       "country": "us",
       "nameEn": "HSTV-L",
@@ -15541,6 +15755,17 @@
         "HEAT": 1174,
         "APDS": 1485
       }
+    },
+    {
+      "id": "us_m1134",
+      "country": "us",
+      "nameEn": "M1134",
+      "nameRu": "M1134",
+      "zoomMin": 3,
+      "zoomMax": 13,
+      "sights": [
+        "AP"
+      ]
     },
     {
       "id": "us_m1296_dragoon",
@@ -18072,6 +18297,28 @@
       }
     },
     {
+      "id": "ussr_aero_nkl_26",
+      "country": "ussr",
+      "nameEn": "NKL-26",
+      "nameRu": "НКЛ-26",
+      "zoomMin": 1.8,
+      "zoomMax": 3.5,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
+      "id": "ussr_aero_nkl_26_42",
+      "country": "ussr",
+      "nameEn": "NKL-26-42",
+      "nameRu": "НКЛ-26-42",
+      "zoomMin": 1.8,
+      "zoomMax": 3.5,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
       "id": "ussr_ai_aew_radar_55j6",
       "country": "ussr",
       "nameEn": "ussr_ai_aew_radar_55j6",
@@ -18080,6 +18327,28 @@
       "zoomMax": 8,
       "sights": [
         "AA"
+      ]
+    },
+    {
+      "id": "ussr_ai_coastal_asm_3k60_bal",
+      "country": "ussr",
+      "nameEn": "ussr_ai_coastal_asm_3k60_bal",
+      "nameRu": "ussr_ai_coastal_asm_3k60_bal",
+      "zoomMin": 1.8,
+      "zoomMax": 3.5,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
+      "id": "ussr_ai_coastal_asm_4k51_rubezh",
+      "country": "ussr",
+      "nameEn": "ussr_ai_coastal_asm_4k51_rubezh",
+      "nameRu": "ussr_ai_coastal_asm_4k51_rubezh",
+      "zoomMin": 1.8,
+      "zoomMax": 3.5,
+      "sights": [
+        "AP"
       ]
     },
     {
@@ -18199,6 +18468,17 @@
       "nameRu": "ussr_ai_sam_radar_snr_75",
       "zoomMin": 7.2,
       "zoomMax": 8,
+      "sights": [
+        "AP"
+      ]
+    },
+    {
+      "id": "ussr_ai_tbm_9k72_elbrus",
+      "country": "ussr",
+      "nameEn": "ussr_ai_tbm_9k72_elbrus",
+      "nameRu": "ussr_ai_tbm_9k72_elbrus",
+      "zoomMin": 1.8,
+      "zoomMax": 3.5,
       "sights": [
         "AP"
       ]
@@ -18772,7 +19052,7 @@
         "HE"
       ],
       "ammoSpeeds": {
-        "HE": 381
+        "HE": 275
       }
     },
     {
@@ -21669,6 +21949,17 @@
       "zoomMax": 4,
       "sights": [
         "AA"
+      ]
+    },
+    {
+      "id": "ussr_ural_4320",
+      "country": "ussr",
+      "nameEn": "ussr_ural_4320",
+      "nameRu": "ussr_ural_4320",
+      "zoomMin": 1.8,
+      "zoomMax": 3.5,
+      "sights": [
+        "AP"
       ]
     },
     {
