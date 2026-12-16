@@ -1,9 +1,9 @@
 {
   "version": 1,
   "source": "datamine",
-  "patchNameRu": "Тень Орла",
-  "patchNameEn": "Eagle's Shadow",
-  "catalogDate": "2026-10-31",
+  "patchNameRu": "Спектр 35",
+  "patchNameEn": "Spectre 35",
+  "catalogDate": "2026-12-16",
   "tanks": [
     {
       "id": "aaa_dummy",
@@ -9894,10 +9894,10 @@
     {
       "id": "jp_mmpm",
       "country": "jp",
-      "nameEn": "jp_mmpm",
-      "nameRu": "jp_mmpm",
-      "zoomMin": 1.8,
-      "zoomMax": 3.5,
+      "nameEn": "MMPM",
+      "nameRu": "MMPM",
+      "zoomMin": 2,
+      "zoomMax": 8,
       "sights": [
         "AP"
       ]
@@ -15761,8 +15761,8 @@
       "country": "us",
       "nameEn": "M1134",
       "nameRu": "M1134",
-      "zoomMin": 3,
-      "zoomMax": 13,
+      "zoomMin": 4,
+      "zoomMax": 12,
       "sights": [
         "AP"
       ]
@@ -21630,6 +21630,26 @@
         "AP_Fast": 850,
         "HEAT": 905,
         "APDS": 1700,
+        "HE": 850
+      }
+    },
+    {
+      "id": "ussr_t_80bv_rm",
+      "country": "ussr",
+      "nameEn": "T-80BV-RM",
+      "nameRu": "Т-80БВ-РМ",
+      "zoomMin": 2.7,
+      "zoomMax": 12,
+      "sights": [
+        "AP_Fast",
+        "HEAT",
+        "APDS",
+        "HE"
+      ],
+      "ammoSpeeds": {
+        "AP_Fast": 850,
+        "HEAT": 905,
+        "APDS": 1660,
         "HE": 850
       }
     },
