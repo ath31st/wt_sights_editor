@@ -1,6 +1,6 @@
 [package]
 name = "wt_sights_editor"
-version = "1.0.1"
+version = "1.0.2"
 description = "WT Sights Editor"
 authors = ["you"]
 edition = "2021"
